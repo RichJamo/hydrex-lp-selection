@@ -1,1 +1,2 @@
 date,pair,pair_address,dex,lp_type,score,fee_tier_bps,est_fees_24h_usd,liquidity_usd,market_cap,pool_age_days,vol_24h,lp_exit_signal,note,score_breakdown
+2027-01-01,VCNT/WETH,0x5eC8FD9B09454e7E2662A2C4c0432f95E896EA79,uniswap,CL/V3,0.5684,30.0,97.96,53612.46,46853371.0,919.22,32653.73,False,,"{""est_fees_per_day_usd"": 0.0299, ""fees_per_tvl_ratio"": 0.46, ""vol_tvl_24h"": 0.0, ""pair_type_score"": 0.0, ""low_tvl_perf"": 0.0443, ""newness_bonus"": 0.015, ""buy_sell_balance"": 0.0192}"
